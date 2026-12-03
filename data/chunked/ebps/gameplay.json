@@ -49121,7 +49121,12 @@
                             },
                             {
                                 "ability": {
-                                    "instance_reference": "abilities/races/common/buildings/retreat_point_mobile_toggle_torch"
+                                    "instance_reference": "abilities/races/common/buildings/retreat_point_mobile_toggle_sp"
+                                }
+                            },
+                            {
+                                "ability": {
+                                    "instance_reference": "abilities/races/common/buildings/withdraw_infantry"
                                 }
                             },
                             {
@@ -49347,11 +49352,37 @@
                             "ability_resource_2": 0.0
                         }
                     }
+                },
+                {
+                    "exts": {
+                        "template_reference": {
+                            "name": "exts",
+                            "value": "ebpextensions\\combat_ext"
+                        },
+                        "reject_attack_command": "False",
+                        "hardpoints": [],
+                        "sight_hardpoint": -1.0,
+                        "attack_move": {
+                            "attack_move_targeting_range": 30.0
+                        },
+                        "idle_targeting": {
+                            "idle_targeting_range": 15.0
+                        },
+                        "kill_action_tree": {
+                            "template_reference": {
+                                "name": "kill_action_tree",
+                                "value": "state_tree_reference_info"
+                            },
+                            "ActionTree_OpeningBranch": ""
+                        },
+                        "unequip_weapons_on_death": "True",
+                        "ui_show_most_progressed_weapon_reload": "False"
+                    }
                 }
             ],
             "pbgid": 2175703.0,
             "parent_pbg": {
-                "instance_reference": ""
+                "instance_reference": "ebps/gameplay/strategic_points/territory_medic_station_us"
             },
             "custom_properties": {
                 "template_reference": {

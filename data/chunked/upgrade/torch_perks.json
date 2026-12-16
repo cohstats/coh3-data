@@ -7828,12 +7828,12 @@
                     "formatter": {
                         "locstring": {
                             "name": "formatter",
-                            "value": "11265395"
+                            "value": "11319431"
                         }
                     },
                     "formatter_arguments": [
                         {
-                            "int_value": 10.0
+                            "int_value": 20.0
                         },
                         {
                             "locstring_value": {
@@ -7844,7 +7844,7 @@
                             }
                         },
                         {
-                            "int_value": 10.0
+                            "int_value": 20.0
                         },
                         {
                             "locstring_value": {
@@ -8075,7 +8075,28 @@
                 "value": "custom_property_template"
             },
             "custom_bool_properties": [],
-            "custom_float_properties": [],
+            "custom_float_properties": [
+                {
+                    "custom_float_property": {
+                        "template_reference": {
+                            "name": "custom_float_property",
+                            "value": "custom_properties\\custom_float_property"
+                        },
+                        "id": "AMOUNT_MANPOWER",
+                        "value": 0.8
+                    }
+                },
+                {
+                    "custom_float_property": {
+                        "template_reference": {
+                            "name": "custom_float_property",
+                            "value": "custom_properties\\custom_float_property"
+                        },
+                        "id": "AMOUNT_FUEL",
+                        "value": 0.8
+                    }
+                }
+            ],
             "custom_int32_properties": [],
             "custom_vector3f_properties": [],
             "custom_pbgid_properties": [],
@@ -13993,7 +14014,7 @@
                     },
                     "formatter_arguments": [
                         {
-                            "int_value": 10.0
+                            "int_value": 15.0
                         },
                         {
                             "locstring_value": {
@@ -14220,7 +14241,18 @@
                 "value": "custom_property_template"
             },
             "custom_bool_properties": [],
-            "custom_float_properties": [],
+            "custom_float_properties": [
+                {
+                    "custom_float_property": {
+                        "template_reference": {
+                            "name": "custom_float_property",
+                            "value": "custom_properties\\custom_float_property"
+                        },
+                        "id": "AMOUNT_MANPOWER",
+                        "value": 0.85
+                    }
+                }
+            ],
             "custom_int32_properties": [],
             "custom_vector3f_properties": [],
             "custom_pbgid_properties": [],
@@ -15240,7 +15272,7 @@
                     },
                     "formatter_arguments": [
                         {
-                            "int_value": 10.0
+                            "int_value": 30.0
                         },
                         {
                             "locstring_value": {
@@ -15365,7 +15397,7 @@
                         "name": "on_action_squad_tree",
                         "value": "state_tree_squad_reference_info"
                     },
-                    "ActionTree_OpeningBranch": "advanced_logistics_us"
+                    "ActionTree_OpeningBranch": "torch_4c_triage"
                 }
             },
             "upgrade_type": [],
@@ -17128,7 +17160,7 @@
                         "name": "on_action_tree",
                         "value": "state_tree_reference_info"
                     },
-                    "ActionTree_OpeningBranch": "torch_launch_bg_content\\bank\\artillery"
+                    "ActionTree_OpeningBranch": ""
                 },
                 "on_begin_action_tree": {
                     "template_reference": {
@@ -17405,6 +17437,286 @@
                         "value": "state_tree_reference_info"
                     },
                     "ActionTree_OpeningBranch": "torch_launch_bg_content\\bank\\dual_strike"
+                },
+                "on_begin_action_tree": {
+                    "template_reference": {
+                        "name": "on_begin_action_tree",
+                        "value": "state_tree_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                },
+                "on_cancel_action_tree": {
+                    "template_reference": {
+                        "name": "on_cancel_action_tree",
+                        "value": "state_tree_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                }
+            },
+            "time_cost": {
+                "cost": {
+                    "action": 0.0,
+                    "command": 0.0,
+                    "popcap": 0.0,
+                    "fuel": 0.0,
+                    "munition": 0.0,
+                    "manpower": 0.0,
+                    "requisition": 0.0,
+                    "ultimate": 0.0,
+                    "ability_resource_1": 0.0,
+                    "ability_resource_2": 0.0
+                },
+                "time_seconds": 0.0
+            },
+            "ui_codex_info": {
+                "exclusive": "False",
+                "priority": 0.0,
+                "ui_position": {
+                    "ui_position_column": -1.0,
+                    "ui_position_row": -1.0
+                }
+            },
+            "ui_event_cue": "False",
+            "ui_info": {
+                "brief_text": {
+                    "locstring": {
+                        "name": "brief_text",
+                        "value": "0"
+                    }
+                },
+                "brief_text_formatter": {
+                    "template_reference": {
+                        "name": "brief_text_formatter",
+                        "value": ""
+                    }
+                },
+                "debug_text": "",
+                "extra_text": {
+                    "locstring": {
+                        "name": "extra_text",
+                        "value": "0"
+                    }
+                },
+                "extra_text_formatter": {
+                    "template_reference": {
+                        "name": "extra_text_formatter",
+                        "value": ""
+                    }
+                },
+                "help_text": {
+                    "locstring": {
+                        "name": "help_text",
+                        "value": "0"
+                    }
+                },
+                "help_text_formatter": {
+                    "template_reference": {
+                        "name": "help_text_formatter",
+                        "value": ""
+                    }
+                },
+                "hotkey_name": "",
+                "icon_name": "",
+                "reveal_for_decryption": "False",
+                "screen_name": {
+                    "locstring": {
+                        "name": "screen_name",
+                        "value": "0"
+                    }
+                },
+                "screen_name_formatter": {
+                    "template_reference": {
+                        "name": "screen_name_formatter",
+                        "value": ""
+                    }
+                },
+                "screen_name_short": {
+                    "locstring": {
+                        "name": "screen_name_short",
+                        "value": "0"
+                    }
+                },
+                "screen_name_short_formatter": {
+                    "template_reference": {
+                        "name": "screen_name_short_formatter",
+                        "value": ""
+                    }
+                },
+                "screen_name_visibility": "visible",
+                "sound": "",
+                "sound_alternative": "",
+                "symbol_icon_name": "",
+                "tooltip_data_template": "",
+                "ui_combine_type": "intersection"
+            },
+            "ui_kicker_icon_name": "",
+            "ui_menu": {
+                "instance_reference": ""
+            },
+            "ui_position": {
+                "ui_position_column": -1.0,
+                "ui_position_row": -1.0
+            },
+            "ui_preview": [],
+            "ui_production_group": "command_panel",
+            "ui_squad_brief_text_override": {
+                "locstring": {
+                    "name": "ui_squad_brief_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_brief_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_brief_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_extra_help_text_override": {
+                "locstring": {
+                    "name": "ui_squad_extra_help_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_extra_help_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_extra_help_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_extra_text_override": {
+                "locstring": {
+                    "name": "ui_squad_extra_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_extra_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_extra_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_help_text_override": {
+                "locstring": {
+                    "name": "ui_squad_help_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_help_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_help_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_icon_override": "",
+            "ui_squad_name_override": {
+                "locstring": {
+                    "name": "ui_squad_name_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_portrait_icon_override": "",
+            "ui_squad_symbol_icon_name_override": "",
+            "upgrade_type": [],
+            "exclusive_game_modes": [
+                {
+                    "game_mode": "no_win_condition"
+                }
+            ],
+            "allow_requirement_bypass": "True"
+        }
+    },
+    "torch_6a_pathfinders_us": {
+        "custom_properties": {
+            "template_reference": {
+                "name": "custom_properties",
+                "value": "custom_property_template"
+            },
+            "child_custom_properties": [],
+            "custom_bool_properties": [],
+            "custom_deferred_entity_state_tree_reference_properties": [],
+            "custom_entity_state_tree_reference_properties": [],
+            "custom_enum_properties": [],
+            "custom_float_properties": [],
+            "custom_global_state_tree_reference_properties": [],
+            "custom_hash_key_properties": [],
+            "custom_int32_properties": [],
+            "custom_loc_string_properties": [],
+            "custom_pbgid_properties": [],
+            "custom_physical_state_tree_reference_properties": [],
+            "custom_reflected_enum_properties": [],
+            "custom_squad_state_tree_reference_properties": [],
+            "custom_vector3f_properties": []
+        },
+        "parent_pbg": {
+            "instance_reference": ""
+        },
+        "pbgid": 2179164.0,
+        "upgrade_bag": {
+            "blueprint_convert_options": {
+                "preserve_upgrade": "Default",
+                "continuous_statetree": "Default"
+            },
+            "duration_seconds": 0.0,
+            "enable_in_hold": "False",
+            "filter_conditions": {
+                "apply_to_application_type": "current_and_future_units",
+                "apply_to_filter_condition_statetree_ref": "",
+                "apply_to_future_units": "current_and_future_units",
+                "apply_to_squad_types": [
+                    {
+                        "squad_type": "infantry"
+                    }
+                ],
+                "apply_to_target_type": "squad",
+                "apply_to_unit_classes": [],
+                "undo_payload_if_disqualified_after_property_change": "True",
+                "undo_payload_on_upgrade_removal": "False",
+                "on_property_change_behavior": "reapply_only_if_stopped"
+            },
+            "global_max_limit": 0.0,
+            "has_speech_code": "False",
+            "is_progress_permanent": "False",
+            "local_max_limit": 0.0,
+            "min_music_intensity": 0.0,
+            "owner_type": "self",
+            "requirements": [],
+            "requirements_openingbranch": "",
+            "requirements_to_complete": [],
+            "speech_code": "",
+            "squad_cost": {
+                "action": 0.0,
+                "command": 0.0,
+                "popcap": 0.0,
+                "fuel": 0.0,
+                "munition": 0.0,
+                "manpower": 0.0,
+                "requisition": 0.0,
+                "ultimate": 0.0,
+                "ability_resource_1": 0.0,
+                "ability_resource_2": 0.0
+            },
+            "state_tree_only_run_on_first_stack": "False",
+            "state_tree_references": {
+                "on_action_entity_tree": {
+                    "template_reference": {
+                        "name": "on_action_entity_tree",
+                        "value": "state_tree_entity_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                },
+                "on_action_squad_tree": {
+                    "template_reference": {
+                        "name": "on_action_squad_tree",
+                        "value": "state_tree_squad_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": "torch_6a_pathfinders_squad"
+                },
+                "on_action_tree": {
+                    "template_reference": {
+                        "name": "on_action_tree",
+                        "value": "state_tree_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": "torch_launch_bg_content\\bank\\pathfinders"
                 },
                 "on_begin_action_tree": {
                     "template_reference": {
@@ -23760,6 +24072,286 @@
                 "sound": "",
                 "sound_alternative": "",
                 "symbol_icon_name": "",
+                "tooltip_data_template": "",
+                "ui_combine_type": "intersection"
+            },
+            "ui_kicker_icon_name": "",
+            "ui_menu": {
+                "instance_reference": ""
+            },
+            "ui_position": {
+                "ui_position_column": -1.0,
+                "ui_position_row": -1.0
+            },
+            "ui_preview": [],
+            "ui_production_group": "command_panel",
+            "ui_squad_brief_text_override": {
+                "locstring": {
+                    "name": "ui_squad_brief_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_brief_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_brief_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_extra_help_text_override": {
+                "locstring": {
+                    "name": "ui_squad_extra_help_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_extra_help_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_extra_help_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_extra_text_override": {
+                "locstring": {
+                    "name": "ui_squad_extra_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_extra_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_extra_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_help_text_override": {
+                "locstring": {
+                    "name": "ui_squad_help_text_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_help_text_override_formatter": {
+                "template_reference": {
+                    "name": "ui_squad_help_text_override_formatter",
+                    "value": ""
+                }
+            },
+            "ui_squad_icon_override": "",
+            "ui_squad_name_override": {
+                "locstring": {
+                    "name": "ui_squad_name_override",
+                    "value": "0"
+                }
+            },
+            "ui_squad_portrait_icon_override": "",
+            "ui_squad_symbol_icon_name_override": "",
+            "upgrade_type": [],
+            "exclusive_game_modes": [
+                {
+                    "game_mode": "no_win_condition"
+                }
+            ],
+            "allow_requirement_bypass": "True"
+        }
+    },
+    "torch_armored_bunker_ger": {
+        "custom_properties": {
+            "template_reference": {
+                "name": "custom_properties",
+                "value": "custom_property_template"
+            },
+            "child_custom_properties": [],
+            "custom_bool_properties": [],
+            "custom_deferred_entity_state_tree_reference_properties": [],
+            "custom_entity_state_tree_reference_properties": [],
+            "custom_enum_properties": [],
+            "custom_float_properties": [],
+            "custom_global_state_tree_reference_properties": [],
+            "custom_hash_key_properties": [],
+            "custom_int32_properties": [],
+            "custom_loc_string_properties": [],
+            "custom_pbgid_properties": [],
+            "custom_physical_state_tree_reference_properties": [],
+            "custom_reflected_enum_properties": [],
+            "custom_squad_state_tree_reference_properties": [],
+            "custom_vector3f_properties": []
+        },
+        "parent_pbg": {
+            "instance_reference": ""
+        },
+        "pbgid": 2179110.0,
+        "upgrade_bag": {
+            "blueprint_convert_options": {
+                "preserve_upgrade": "Default",
+                "continuous_statetree": "Default"
+            },
+            "duration_seconds": 0.0,
+            "enable_in_hold": "True",
+            "filter_conditions": {
+                "apply_to_application_type": "current_and_future_units",
+                "apply_to_filter_condition_statetree_ref": "",
+                "apply_to_future_units": "current_and_future_units",
+                "apply_to_squad_types": [
+                    {
+                        "squad_type": "building"
+                    }
+                ],
+                "apply_to_target_type": "squad",
+                "apply_to_unit_classes": [],
+                "undo_payload_if_disqualified_after_property_change": "True",
+                "undo_payload_on_upgrade_removal": "False",
+                "on_property_change_behavior": "reapply_only_if_stopped"
+            },
+            "global_max_limit": 1.0,
+            "has_speech_code": "False",
+            "is_progress_permanent": "False",
+            "local_max_limit": 0.0,
+            "min_music_intensity": 0.0,
+            "owner_type": "player",
+            "requirements": [],
+            "requirements_openingbranch": "",
+            "requirements_to_complete": [],
+            "speech_code": "",
+            "squad_cost": {
+                "action": 0.0,
+                "command": 0.0,
+                "popcap": 0.0,
+                "fuel": 0.0,
+                "munition": 0.0,
+                "manpower": 0.0,
+                "requisition": 0.0,
+                "ultimate": 0.0,
+                "ability_resource_1": 0.0,
+                "ability_resource_2": 0.0
+            },
+            "state_tree_only_run_on_first_stack": "False",
+            "state_tree_references": {
+                "on_action_entity_tree": {
+                    "template_reference": {
+                        "name": "on_action_entity_tree",
+                        "value": "state_tree_entity_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                },
+                "on_action_squad_tree": {
+                    "template_reference": {
+                        "name": "on_action_squad_tree",
+                        "value": "state_tree_squad_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": "torch_armored_bunkers"
+                },
+                "on_action_tree": {
+                    "template_reference": {
+                        "name": "on_action_tree",
+                        "value": "state_tree_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                },
+                "on_begin_action_tree": {
+                    "template_reference": {
+                        "name": "on_begin_action_tree",
+                        "value": "state_tree_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                },
+                "on_cancel_action_tree": {
+                    "template_reference": {
+                        "name": "on_cancel_action_tree",
+                        "value": "state_tree_reference_info"
+                    },
+                    "ActionTree_OpeningBranch": ""
+                }
+            },
+            "time_cost": {
+                "cost": {
+                    "action": 0.0,
+                    "command": 0.0,
+                    "popcap": 0.0,
+                    "fuel": 0.0,
+                    "munition": 0.0,
+                    "manpower": 0.0,
+                    "requisition": 0.0,
+                    "ultimate": 0.0,
+                    "ability_resource_1": 0.0,
+                    "ability_resource_2": 0.0
+                },
+                "time_seconds": 0.0
+            },
+            "ui_codex_info": {
+                "exclusive": "False",
+                "priority": 0.0,
+                "ui_position": {
+                    "ui_position_column": -1.0,
+                    "ui_position_row": -1.0
+                }
+            },
+            "ui_event_cue": "False",
+            "ui_info": {
+                "brief_text": {
+                    "locstring": {
+                        "name": "brief_text",
+                        "value": "0"
+                    }
+                },
+                "brief_text_formatter": {
+                    "template_reference": {
+                        "name": "brief_text_formatter",
+                        "value": ""
+                    }
+                },
+                "debug_text": "",
+                "extra_text": {
+                    "locstring": {
+                        "name": "extra_text",
+                        "value": "0"
+                    }
+                },
+                "extra_text_formatter": {
+                    "template_reference": {
+                        "name": "extra_text_formatter",
+                        "value": ""
+                    }
+                },
+                "help_text": {
+                    "locstring": {
+                        "name": "help_text",
+                        "value": "0"
+                    }
+                },
+                "help_text_formatter": {
+                    "template_reference": {
+                        "name": "help_text_formatter",
+                        "value": ""
+                    }
+                },
+                "hotkey_name": "",
+                "icon_name": "torch/perks/torch_perk_2a_1",
+                "reveal_for_decryption": "False",
+                "screen_name": {
+                    "locstring": {
+                        "name": "screen_name",
+                        "value": "0"
+                    }
+                },
+                "screen_name_formatter": {
+                    "template_reference": {
+                        "name": "screen_name_formatter",
+                        "value": ""
+                    }
+                },
+                "screen_name_short": {
+                    "locstring": {
+                        "name": "screen_name_short",
+                        "value": "0"
+                    }
+                },
+                "screen_name_short_formatter": {
+                    "template_reference": {
+                        "name": "screen_name_short_formatter",
+                        "value": ""
+                    }
+                },
+                "screen_name_visibility": "visible",
+                "sound": "",
+                "sound_alternative": "",
+                "symbol_icon_name": "torch/perks/torch_perk_2a_1",
                 "tooltip_data_template": "",
                 "ui_combine_type": "intersection"
             },
